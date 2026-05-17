@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Flower Garden Love</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    overflow-x:hidden;
+    background:#ffdfe8;
+    color:white;
+}
+
+.hero{
+    position:relative;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px;
+    overflow:hidden;
+    background:
+    linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.35)),
+    url('https://images.unsplash.com/photo-1526047932273-341f2a7631f9?q=80&w=1974&auto=format&fit=crop') center/cover;
+}
+
+.petals span{
+    position:absolute;
+    top:-10%;
+    width:25px;
+    height:25px;
+    background:pink;
+    border-radius:0 70% 70% 70%;
+    opacity:.7;
+    animation:fall linear infinite;
+}
+
+.petals span:nth-child(1){ left:10%; animation-duration:10s; }
+.petals span:nth-child(2){ left:25%; animation-duration:14s; width:18px; height:18px; }
+.petals span:nth-child(3){ left:40%; animation-duration:12s; }
+.petals span:nth-child(4){ left:55%; animation-duration:9s; }
+.petals span:nth-child(5){ left:70%; animation-duration:13s; }
+.petals span:nth-child(6){ left:85%; animation-duration:11s; }
+
+@keyframes fall{
+    0%{ transform:translateY(-10vh) rotate(0deg); }
+    100%{ transform:translateY(110vh) rotate(360deg); }
+}
+
+.content{
+    max-width:800px;
+    z-index:2;
+}
+
+.title{
+    font-family:'Great Vibes',cursive;
+    font-size:95px;
+    margin-bottom:20px;
+    text-shadow:0 0 20px rgba(255,255,255,.8);
+}
+
+.subtitle{
+    font-size:22px;
+    line-height:1.8;
+    margin-bottom:35px;
+}
+
+.love-box{
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(10px);
+    padding:25px;
+    border-radius:25px;
+    border:1px solid rgba(255,255,255,.3);
+    box-shadow:0 0 25px rgba(255,255,255,.2);
+}
+
+.photo-frame{
+    margin:40px auto;
+    width:280px;
+    height:350px;
+    border:8px solid white;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 0 30px rgba(255,255,255,.5);
+}
+
+.photo-frame img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.romantic-text{
+    margin-top:30px;
+    font-size:20px;
+    line-height:1.8;
+}
+
+button{
+    margin-top:35px;
+    padding:15px 35px;
+    border:none;
+    border-radius:50px;
+    background:#ff8fb1;
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+    box-shadow:0 0 15px rgba(255,255,255,.5);
+}
+
+button:hover{
+    transform:scale(1.08);
+    background:#ff6c98;
+}
+
+.music{
+    position:fixed;
+    top:20px;
+    right:20px;
+    z-index:99;
+    background:rgba(255,255,255,.2);
+    padding:12px 20px;
+    border-radius:50px;
+    backdrop-filter:blur(10px);
+}
+
+@media(max-width:768px){
+.title{ font-size:65px; }
+.subtitle{ font-size:18px; }
+.photo-frame{
+    width:230px;
+    height:300px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<audio autoplay loop>
+    <source src="https://cdn.discordapp.com/attachments/1408154882979921940/1505597488776871996/ssstik.io_1779032796503.mp3?ex=6a0b346d&is=6a09e2ed&hm=5bbd8fef4cfbc335133c929dbaaa268641c05f390dcd03208d6939f83a581c83&" type="audio/mpeg">
+</audio>
+
+<div class="music">
+🎵 intro end of world
+</div>
+
+<section class="hero">
+
+<div class="petals">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+<div class="content">
+
+<div class="love-box">
+
+<h1 class="title">
+To My Favorite Person
+</h1>
+
+<p class="subtitle">
+Every moment with you feels like
+walking inside a beautiful flower garden.
+Soft, warm, calm, and full of love.
+</p>
+
+<div class="photo-frame">
+    <img src="https://cdn.discordapp.com/attachments/1408154882979921940/1482703733761511425/WhatsApp_Image_2026-03-15_at_00.56.32.jpeg?ex=6a0af975&is=6a09a7f5&hm=b77f604fbcdedda8bad1037135f777fb7e799079dda9ca117548b92acfee6e0c&" alt="couple">
+</div>
+
+<p class="romantic-text">
+You are the reason my world feels softer,
+my heart feels calmer,
+and my days feel more beautiful.
+<br><br>
+Like flowers blooming after the rain,
+you came into my life
+and made everything feel alive again.
+🌸
+</p>
+
+<button onclick="showLove()">
+Click Me 💖
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<script>
+function showLove(){
+    alert("I Love You More Every Single Day 💕");
+}
+</script>
+
+</body>
+</html>
